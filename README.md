@@ -1,5 +1,7 @@
 # cc-done-toast
 
+**English** | [繁體中文](README.zh-TW.md)
+
 A Windows toast notification when Claude Code finishes a turn — showing the
 session's auto-generated title (the one you see in `/resume`) so you know
 *which* Claude is done, not just *that* one is done.
