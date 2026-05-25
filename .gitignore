@@ -1,0 +1,12 @@
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs left behind during local debugging
+*.log
+
+# IDE settings
+.vscode/
+.idea/
